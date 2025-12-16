@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Administrador de Productos</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom px-4">
+    <span class="navbar-brand fw-bold text-primary">FIFTY ONE</span>
+
+    <div class="mx-auto fw-bold">ADMINISTRADOR</div>
+
+    <div class="d-flex gap-3">
+        <i class="bi bi-bell fs-5"></i>
+        <i class="bi bi-person-circle fs-5"></i>
+        <i class="bi bi-box-arrow-right fs-5"></i>
+    </div>
+</nav>
+
+<!-- CONTENIDO -->
+<div class="container my-4 bg-white p-4 rounded shadow-sm">
+
+    <h5 class="fw-bold mb-3">ADMINISTRADOR DE PRODUCTOS</h5>
+
+    <!-- BOTONES -->
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <button class="btn btn-primary">NUEVO</button>
+        <button class="btn btn-primary">EDITAR</button>
+    </div>
+
+    <!-- FILTROS -->
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <div>
+            mostrar
+            <select class="form-select d-inline w-auto">
+                <option>5</option>
+                <option>10</option>
+                <option>20</option>
+            </select>
+            registros
+        </div>
+
+        <div>
+            Buscar:
+            <input type="text" class="form-control d-inline w-auto">
+        </div>
+    </div>
+
+    <!-- TABLA -->
+    <div class="table-responsive">
+        <table class="table table-bordered align-middle text-center">
+            <thead class="table-light">
+                <tr>
+                    <th>id ↑↓</th>
+                    <th>nombres ↑↓</th>
+                    <th>pais ↑↓</th>
+                    <th>nombres ↑↓</th>
+                    <th>pais ↑↓</th>
+                    <th>IMG</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>id</td>
+                    <td>mercurio liquido</td>
+                    <td>colombia</td>
+                    <td>mercurio liquido</td>
+                    <td>COL</td>
+                    <td><img src="https://via.placeholder.com/50"></td>
+                </tr>
+                <tr>
+                    <td>id</td>
+                    <td>soflan gaseoso</td>
+                    <td>venezuela</td>
+                    <td>soflan gaseoso</td>
+                    <td>VEN</td>
+                    <td><img src="https://via.placeholder.com/50"></td>
+                </tr>
+                <tr>
+                    <td>id</td>
+                    <td>bateria acida</td>
+                    <td>argentina</td>
+                    <td>bateria acida</td>
+                    <td>ARG</td>
+                    <td><img src="https://via.placeholder.com/50"></td>
+                </tr>
+                <tr>
+                    <td>id</td>
+                    <td>sal radioactiva</td>
+                    <td>peru</td>
+                    <td>sal radioactiva</td>
+                    <td>PER</td>
+                    <td><img src="https://via.placeholder.com/50"></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- PAGINACIÓN -->
+    <div class="d-flex justify-content-end gap-2 mt-3">
+        <button class="btn btn-outline-primary">anterior</button>
+        <button class="btn btn-primary">1</button>
+        <button class="btn btn-outline-primary">siguiente</button>
+    </div>
+
+</div>
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+</body>
+</html>
